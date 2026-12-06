@@ -10,7 +10,7 @@
 
 ## Link do Google Drive
 
-- **Pasta/Arquivos do Projeto**: [https\://drive.google.com/drive/folders/1b8KwGariMgq\_LDGB5ZHUzbvkoMvLOsn0?usp=drive\_link](https://drive.google.com/drive/folders/1b8KwGariMgq_LDGB5ZHUzbvkoMvLOsn0?usp=drive_link)
+- **Pasta/Arquivos do Projeto**: [https\://drive.google.com/drive/folders/1b8KwGariMgq\_LDGB5ZHUzbvkoMvLOsn0?usp=drive\_link](https://drive.google.com/drive/folders/1b8KwGariMgq_LDGB5ZHUzbvkoMvLOsn0?usp=sharing)
 
 ---
 
