@@ -1,6 +1,6 @@
 # Desafio 2: Análise Exploratória e Teste de Hipótese em Python
 
-## 👥 Integrantes da Equipe
+## Integrantes da Equipe
 
 - **Sara Gabriele Pinheiro Sanches**  
 - **Natanael Christian Nunes Damasceno**  
@@ -8,13 +8,13 @@
 
 ---
 
-## 🔗 Link do Google Drive
+## Link do Google Drive
 
 - **Pasta/Arquivos do Projeto**: [https\://drive.google.com/drive/folders/1b8KwGariMgq\_LDGB5ZHUzbvkoMvLOsn0?usp=drive\_link](https://drive.google.com/drive/folders/1b8KwGariMgq_LDGB5ZHUzbvkoMvLOsn0?usp=drive_link)
 
 ---
 
-## 📌 1\. A Base Escolhida
+## 1\. A Base Escolhida
 
 - **Fonte dos Dados**: Modelo reanálise oceanográfico **CMEMS / GLORYS12V1** (Copernicus Marine Service) cobrindo a região polar do Oceano Austral (latitudes 80°S a 60°S e longitudes 180°W a 30°W) para o ano de 2026\.  
 - **Tamanho da Base**: 540 observações (superando o requisito mínimo de 300 linhas).  
@@ -22,7 +22,7 @@
 
 ---
 
-## ❓ 2\. As Perguntas Investigadas
+##  2\. As Perguntas Investigadas
 
 1. **Pergunta 1 (Sazonalidade)**: *Como a salinidade média da camada de superfície varia ao longo dos meses de Janeiro a Setembro de 2026 no Oceano Austral?*  
 2. **Pergunta 2 (Perfil Vertical)**: *Como a concentração de sal se comporta à medida que a profundidade aumenta (da superfície até \~92m)?*  
@@ -34,7 +34,7 @@ Para cientistas ambientais e gestores de políticas climáticas, entender se as 
 
 ---
 
-## 🛠️ 3\. Preparação dos Dados
+##  3\. Preparação dos Dados
 
 - **Inspeção de Tipos**: Leitura e conversão das datas para formato temporal e verificação da integridade das 10 estações oceanográficas.  
 - **Tratamento de Ausentes**: A base completa apresentou zero valores nulos ou duplicados.  
@@ -42,7 +42,7 @@ Para cientistas ambientais e gestores de políticas climáticas, entender se as 
 
 ---
 
-## 📊 4\. Análise e Resultados Estatísticos
+##  4\. Análise e Resultados Estatísticos
 
 | Mês | Salinidade Superfície (0,49m) \[PSU\] | Salinidade Profunda (92,33m) \[PSU\] | Diferença (Superfície \- Profunda) \[PSU\] |
 | :---- | :---- | :---- | :---- |
@@ -62,7 +62,7 @@ Para cientistas ambientais e gestores de políticas climáticas, entender se as 
 
 ---
 
-## 🧪 5\. Teste de Hipótese
+##  5\. Teste de Hipótese
 
 Para responder à **Pergunta 3**, testou-se a comparação entre os dois grupos pareados (Superfície vs. 92,33m):
 
@@ -85,7 +85,7 @@ Como o **valor-p ($0,000781$) é significativamente menor que $lpha=0,05$**, **R
 
 ---
 
-## 📈 6\. Principais Conclusões
+##  6\. Principais Conclusões
 
 1. A camada superficial sofre intensa variabilidade sazonal, aumentando sua salinidade de 32,87 PSU (verão) para 33,91 PSU (inverno).  
 2. A camada de 92m funciona como um reservatório salino estável (\~34,11 PSU), protegido das oscilações atmosféricas diretas.  
@@ -93,7 +93,7 @@ Como o **valor-p ($0,000781$) é significativamente menor que $lpha=0,05$**, **R
 
 ---
 
-## 💡 7\. Reflexão
+##  7\. Reflexão
 
 ### O que ficou mais fácil em Python do que em uma planilha?
 
